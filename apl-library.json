@@ -1,20 +1,20 @@
 {
-  "name": "eth_tester",
-  "package": "eth-tester",
-  "version": "1.0.0",
-  "title": "مكتبة eth_tester — مكتبة eth_tester للغة APL للغة APL",
-  "description": "مكتبة eth_tester للغة APL. كلمات عربية للغة APL تلف حزمة eth_tester.",
-  "entry": "eth_tester_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "eth-tester"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "eth_tester"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-eth_tester"
+ "name": "eth_tester",
+ "package": "eth-tester",
+ "version": "1.0.0",
+ "title": "مكتبة eth_tester للغة APL",
+ "description": "مكتبة eth_tester للغة APL. كلمات عربية للغة APL تلف حزمة eth_tester.",
+ "entry": "eth_tester_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "eth-tester"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "eth_tester"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-eth_tester"
 }
